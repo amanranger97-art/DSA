@@ -10,6 +10,7 @@
 | [0040-combination-sum-ii](https://github.com/amanranger97-art/DSA/tree/master/0040-combination-sum-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/amanranger97-art/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0905-sort-array-by-parity](https://github.com/amanranger97-art/DSA/tree/master/0905-sort-array-by-parity) |
+| [2256-minimum-average-difference](https://github.com/amanranger97-art/DSA/tree/master/2256-minimum-average-difference) |
 ## Backtracking
 |  |
 | ------- |
@@ -132,4 +133,8 @@
 | [0844-backspace-string-compare](https://github.com/amanranger97-art/DSA/tree/master/0844-backspace-string-compare) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/amanranger97-art/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3174-clear-digits](https://github.com/amanranger97-art/DSA/tree/master/3174-clear-digits) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/amanranger97-art/DSA/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
